@@ -114,22 +114,13 @@ Me interesa desarrollar soluciones tecnológicas enfocadas en:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dannajmg13-ops&bg_color=0D0B14&color=D8B4FE&line=A970FF&point=FFFFFF&area=true&area_color=54258C&hide_border=true&radius=12&custom_title=Mi%20historial%20de%20contribuciones" width="100%"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=dannajmg13-ops&bg_color=0D0B14&color=D8B4FE&line=A970FF&point=FFFFFF&area=true&area_color=54258C&hide_border=true&radius=12&custom_title=Mi%20historial%20de%20contribuciones" width="100%" alt="Mi actividad en GitHub"/>
 
 </div>
 
 
 ---
 
-## 🐍 Mis contribuciones
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/dannajmg13-ops/dannajmg13-ops/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-</div>
-
----
 
 ## 🌐 Conectemos
 
