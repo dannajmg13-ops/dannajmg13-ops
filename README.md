@@ -1,7 +1,8 @@
 <!-- BANNER PRINCIPAL -->
 <div align="center">
 
- <img width="100%" src="https://capsule-render.vercel.app/api?type=wave&color=0:120B20,50:54258C,100:A970FF&height=200&section=header&text=Danna%20Mi%C3%B1an&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Code%20and%20Create&descAlignY=60&descSize=20" alt="Danna Miñan - Code and Create"/>
+ <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0D0B14&height=180&section=header&text=Danna%20Mi%C3%B1an&fontSize=55&fontColor=D8B4FE&animation=fadeIn&fontAlignY=45&desc=Code%20and%20Create&descAlignY=70&descSize=20"/>
+
 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=B78AFF&center=true&vCenter=true&width=600&lines=Desarrollo+Web" />
