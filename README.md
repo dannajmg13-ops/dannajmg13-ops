@@ -2,7 +2,7 @@
 <h1 align="center">¡Hola! 👋 Soy Danna Miñan</h1>
 
 <h3 align="center">
-  Estudiante de Ingeniería de Sistemas | Software Developer
+  Systems Engineering Student | Software Developer
 </h3>
 
 <p align="center">
@@ -13,15 +13,15 @@
 
 ### 👩‍💻 Sobre mí
 
-Soy estudiante de Ingeniería de Sistemas en la Universidad Tecnológica del Perú (UTP). Me interesa el desarrollo de software, la creación de soluciones tecnológicas y el aprendizaje constante de nuevas herramientas y tecnologías.
+Soy estudiante de Ingeniería de Sistemas, interesada en el desarrollo de software, la creación de soluciones tecnológicas y el aprendizaje constante de nuevas herramientas.
 
-Actualmente estoy fortaleciendo mis habilidades en desarrollo backend y frontend, con especial interés en la ciberseguridad, la protección de datos y la seguridad informática.
+Actualmente estoy fortaleciendo mis habilidades en desarrollo de aplicaciones y tecnologías web, mientras exploro áreas como la ciberseguridad, la protección de datos y la seguridad informática.
 
-- 🎓 Estudiante de Ingeniería de Sistemas.
 - 💻 Interesada en el desarrollo de software.
 - 🔐 Explorando el mundo de la ciberseguridad.
 - 🌱 En constante aprendizaje y crecimiento profesional.
-- 🚀 Siempre dispuesta a asumir nuevos retos tecnológicos.
+- 🚀 Motivada por crear soluciones tecnológicas.
+- 🧩 Interesada en la innovación y la resolución de problemas.
 
 ---
 
@@ -50,11 +50,12 @@ Actualmente estoy fortaleciendo mis habilidades en desarrollo backend y frontend
 ### 🎯 Áreas de interés
 
 - Desarrollo de software.
-- Desarrollo de aplicaciones web.
+- Desarrollo backend y frontend.
 - Ciberseguridad y seguridad informática.
-- Protección de información y gestión de riesgos.
+- Protección de datos y gestión de riesgos.
 - Bases de datos.
-- Innovación y nuevas tecnologías.
+- Arquitectura de software.
+- Innovación tecnológica.
 
 ---
 
@@ -68,7 +69,7 @@ Actualmente estoy fortaleciendo mis habilidades en desarrollo backend y frontend
 
 ---
 
-### 📊 Estadísticas de GitHub
+### 📊 GitHub Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=dannajmg13-ops&show_icons=true&theme=tokyonight&hide_border=true" />
@@ -79,7 +80,7 @@ Actualmente estoy fortaleciendo mis habilidades en desarrollo backend y frontend
 
 ### 🌐 Conectemos
 
-<p align="left">
+<p align="center">
   <a href="https://github.com/dannajmg13-ops">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
