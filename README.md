@@ -26,9 +26,10 @@ Actualmente estoy fortaleciendo mis habilidades en desarrollo frontend y backend
 ---
 
 
+
 <div align="center">
 
-## 🛠️ Tecnologías y herramientas
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Technologies+%26+Tools;My+Developer+Stack;Always+Learning+New+Things" />
 
 ### 💻 Languages
 
@@ -55,6 +56,7 @@ Actualmente estoy fortaleciendo mis habilidades en desarrollo frontend y backend
 <img src="https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white" />
 
 </div>
+
 
 ---
 
