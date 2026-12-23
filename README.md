@@ -9,10 +9,6 @@
   💻 Apasionada por la tecnología, el desarrollo de software y la innovación.
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dannajmg13-ops&label=Profile%20views&color=blueviolet&style=flat" />
-</p>
-
 ---
 
 ## 👩‍💻 Sobre mí
