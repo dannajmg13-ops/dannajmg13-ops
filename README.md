@@ -25,43 +25,36 @@ Actualmente estoy fortaleciendo mis habilidades en desarrollo frontend y backend
 
 ---
 
+
+<div align="center">
+
 ## 🛠️ Tecnologías y herramientas
 
 ### 💻 Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=java,js,ts,php,python" />
-</p>
+<img src="https://skillicons.dev/icons?i=java,js,ts,php,python" />
 
 ### 🎨 Frontend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,vue" />
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,react,vue" />
 
 ### ⚙️ Backend Development
 
-<p>
-  <img src="https://skillicons.dev/icons?i=spring,nodejs" />
-</p>
+<img src="https://skillicons.dev/icons?i=spring,nodejs" />
 
 ### 🗄️ Databases
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
-</p>
+<img src="https://skillicons.dev/icons?i=mysql,postgres" />
 
 ### 🔧 Tools & Technologies
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,maven,docker,pnpm,figma,vscode" />
-</p>
+<img src="https://skillicons.dev/icons?i=git,github,maven,docker,pnpm,figma,vscode" />
 
 ### 🗃️ Database Management
 
-<p>
-  <img src="https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white" />
-</p>
+<img src="https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white" />
+
+</div>
 
 ---
 
