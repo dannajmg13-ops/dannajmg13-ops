@@ -1,5 +1,5 @@
 
-<h1 align="center">¡Hola! 👋 Soy Danna Miñan</h1>
+<h1 align="center">¡Hola! Soy Danna Miñan</h1>
 
 <h3 align="center">
   Systems Engineering Student | Software Developer
