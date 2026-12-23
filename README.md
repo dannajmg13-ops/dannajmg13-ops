@@ -9,13 +9,17 @@
   💻 Apasionada por la tecnología, el desarrollo de software y la innovación.
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=dannajmg13-ops&label=Profile%20views&color=blueviolet&style=flat" />
+</p>
+
 ---
 
-### 👩‍💻 Sobre mí
+## 👩‍💻 Sobre mí
 
 Soy estudiante de Ingeniería de Sistemas, interesada en el desarrollo de software, la creación de soluciones tecnológicas y el aprendizaje constante de nuevas herramientas.
 
-Actualmente estoy fortaleciendo mis habilidades en desarrollo de aplicaciones y tecnologías web, mientras exploro áreas como la ciberseguridad, la protección de datos y la seguridad informática.
+Actualmente estoy fortaleciendo mis habilidades en desarrollo frontend y backend, mientras exploro áreas como la ciberseguridad, la protección de datos y la seguridad informática.
 
 - 💻 Interesada en el desarrollo de software.
 - 🔐 Explorando el mundo de la ciberseguridad.
@@ -25,60 +29,94 @@ Actualmente estoy fortaleciendo mis habilidades en desarrollo de aplicaciones y 
 
 ---
 
-### 🛠️ Tecnologías y herramientas
+## 🛠️ Tecnologías y herramientas
 
-**Lenguajes de programación**
+### 💻 Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js,php" />
+  <img src="https://skillicons.dev/icons?i=java,js,ts,php,python" />
 </p>
 
-**Desarrollo web**
+### 🎨 Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,spring,nodejs" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,vue" />
 </p>
 
-**Herramientas**
+### ⚙️ Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,maven,mysql,docker" />
+  <img src="https://skillicons.dev/icons?i=spring,nodejs" />
+</p>
+
+### 🗄️ Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" />
+</p>
+
+### 🔧 Tools & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,maven,docker,pnpm,figma,vscode" />
+</p>
+
+### 🗃️ Database Management
+
+<p>
+  <img src="https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white" />
 </p>
 
 ---
 
-### 🎯 Áreas de interés
+## 🎯 Áreas de interés
 
 - Desarrollo de software.
-- Desarrollo backend y frontend.
+- Desarrollo frontend y backend.
 - Ciberseguridad y seguridad informática.
 - Protección de datos y gestión de riesgos.
 - Bases de datos.
 - Arquitectura de software.
-- Innovación tecnológica.
+- Innovación y nuevas tecnologías.
 
 ---
 
-### 📚 Actualmente aprendiendo
+## 📚 Actualmente aprendiendo
 
-- Java y Spring Boot.
-- Desarrollo backend.
+- Desarrollo backend con Java y Spring Boot.
+- Desarrollo de aplicaciones web.
 - Arquitectura de software.
 - Buenas prácticas de programación.
 - Fundamentos de ciberseguridad.
 
 ---
 
-### 📊 GitHub Stats
+## 📂 Proyectos
+
+Me interesa desarrollar soluciones tecnológicas enfocadas en:
+
+- Sistemas de gestión e inventarios.
+- Aplicaciones web.
+- Sistemas de información.
+- Diseño de interfaces y experiencia de usuario (UI/UX).
+- Automatización de procesos.
+
+---
+
+## 📊 GitHub Stats
 
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=dannajmg13-ops&show_icons=true&theme=tokyonight&hide_border=true" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dannajmg13-ops&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=dannajmg13-ops&theme=tokyonight&hide_border=true" />
+</p>
+
 ---
 
-### 🌐 Conectemos
+## 🌐 Conectemos
 
 <p align="center">
   <a href="https://github.com/dannajmg13-ops">
@@ -91,6 +129,6 @@ Actualmente estoy fortaleciendo mis habilidades en desarrollo de aplicaciones y 
 
 ---
 
-<p align="center">
-  <i>"Aprender, construir e innovar: un commit a la vez."</i> 🚀
-</p>
+<h3 align="center">
+  ✨ "Aprender, construir e innovar: un commit a la vez." 🚀
+</h3>
