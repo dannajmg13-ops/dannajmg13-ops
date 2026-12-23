@@ -2,7 +2,7 @@
 <!-- BANNER SUPERIOR -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:120B20,50:54258C,100:A970FF&height=200&section=header&text=Danna%20Miñan&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Ingenier%C3%ADa%20de%20Sistemas%20%7C%20Desarrolladora%20de%20Software&descAlignY=55&descSize=17"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:120B20,50:54258C,100:A970FF&height=200&section=header&text=Danna%20Miñan&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Desarrollo%20Web&descAlignY=55&descSize=20"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=B78AFF&center=true&vCenter=true&width=600&lines=Desarrollo+de+Software+%F0%9F%92%BB;Explorando+la+Ciberseguridad+%F0%9F%94%90;Siempre+Aprendiendo+Nuevas+Tecnolog%C3%ADas+%F0%9F%9A%80" />
 
@@ -19,6 +19,7 @@ Soy estudiante de Ingeniería de Sistemas, apasionada por la tecnología, el des
 Me interesa aprender constantemente y fortalecer mis habilidades para desarrollar soluciones tecnológicas, explorando tanto el desarrollo frontend como backend, con especial interés en la ciberseguridad.
 
 - 💻 Desarrollo de software.
+- 🔐 Ciberseguridad y seguridad informática.
 - 🌱 Aprendizaje constante.
 - 🚀 Innovación y nuevas tecnologías.
 - 🧩 Resolución de problemas.
