@@ -2,9 +2,7 @@
 <!-- BANNER PRINCIPAL -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:120B20,50:54258C,100:A970FF&height=200&section=header&text=Danna%20Miñan&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Desarrollo%20Web&descAlignY=55&descSize=20"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=B78AFF&center=true&vCenter=true&width=600&lines=Desarrollo+Web" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:120B20,50:54258C,100:A970FF&height=200&section=header&text=Danna%20Miñan&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Building%20ideas%20into%20reality&descAlignY=55&descSize=18"/>
 
 </div>
 
@@ -118,9 +116,7 @@ Me interesa desarrollar soluciones tecnológicas enfocadas en:
 
 </div>
 
-
 ---
-
 
 ## 🌐 Conectemos
 
