@@ -81,8 +81,6 @@ Actualmente estoy fortaleciendo mis habilidades en desarrollo frontend y backend
 
 ## 📂 Proyectos
 
-Me interesa desarrollar soluciones tecnológicas enfocadas en:
-
 - Sistemas de gestión e inventarios.
 - Aplicaciones web.
 - Sistemas de información.
