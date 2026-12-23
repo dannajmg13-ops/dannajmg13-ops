@@ -146,4 +146,4 @@ Me interesa desarrollar soluciones tecnológicas enfocadas en:
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:120B20,50:54258C,100:A970FF&height=100&section=footer"/>
 
 </div>
- ponlo aca
+
