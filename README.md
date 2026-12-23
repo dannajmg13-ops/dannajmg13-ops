@@ -73,7 +73,6 @@ Actualmente estoy fortaleciendo mis habilidades en desarrollo frontend y backend
 
 - Desarrollo de software.
 - Desarrollo frontend y backend.
-- Ciberseguridad y seguridad informática.
 - Protección de datos y gestión de riesgos.
 - Bases de datos.
 - Arquitectura de software.
@@ -130,5 +129,5 @@ Me interesa desarrollar soluciones tecnológicas enfocadas en:
 ---
 
 <h3 align="center">
-  ✨ "Aprender, construir e innovar: un commit a la vez." 🚀
+  ✨🚀
 </h3>
