@@ -1,8 +1,9 @@
-
 <!-- BANNER PRINCIPAL -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:120B20,50:54258C,100:A970FF&height=200&section=header&text=Danna%20Miñan&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Building%20ideas%20into%20reality&descAlignY=55&descSize=18"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:120B20,50:54258C,100:A970FF&height=200&section=header&text=Danna%20Miñan&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Code%20%26%20Create&descAlignY=55&descSize=20"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=B78AFF&center=true&vCenter=true&width=600&lines=Desarrollo+Web" />
 
 </div>
 
@@ -21,7 +22,6 @@ Soy estudiante de Ingeniería de Sistemas, apasionada por la tecnología, el des
 Me interesa aprender constantemente y fortalecer mis habilidades para desarrollar soluciones tecnológicas, explorando tanto el desarrollo frontend como backend, con especial interés en la ciberseguridad.
 
 - 💻 Desarrollo de software.
-- 🔐 Ciberseguridad y seguridad informática.
 - 🌱 Aprendizaje constante.
 - 🚀 Innovación y nuevas tecnologías.
 - 🧩 Resolución de problemas.
@@ -116,7 +116,9 @@ Me interesa desarrollar soluciones tecnológicas enfocadas en:
 
 </div>
 
+
 ---
+
 
 ## 🌐 Conectemos
 
@@ -142,3 +144,4 @@ Me interesa desarrollar soluciones tecnológicas enfocadas en:
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:120B20,50:54258C,100:A970FF&height=100&section=footer"/>
 
 </div>
+ ponlo aca
