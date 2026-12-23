@@ -1,10 +1,10 @@
 
-<!-- BANNER SUPERIOR -->
+<!-- BANNER PRINCIPAL -->
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:120B20,50:54258C,100:A970FF&height=200&section=header&text=Danna%20Miñan&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Desarrollo%20Web&descAlignY=55&descSize=20"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=B78AFF&center=true&vCenter=true&width=600&lines=Desarrollo+de+Software+%F0%9F%92%BB;Explorando+la+Ciberseguridad+%F0%9F%94%90;Siempre+Aprendiendo+Nuevas+Tecnolog%C3%ADas+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=B78AFF&center=true&vCenter=true&width=600&lines=Desarrollo+Web" />
 
 </div>
 
@@ -12,7 +12,11 @@
 
 ## 💜 Sobre mí
 
+<div align="center">
+
 <img align="right" width="180" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+
+</div>
 
 Soy estudiante de Ingeniería de Sistemas, apasionada por la tecnología, el desarrollo de software y la innovación.
 
@@ -32,27 +36,27 @@ Me interesa aprender constantemente y fortalecer mis habilidades para desarrolla
 
 <div align="center">
 
-### Lenguajes de programación
+### 💻 Lenguajes de programación
 
 <img src="https://skillicons.dev/icons?i=java,js,ts,php,python&theme=dark" />
 
-### Desarrollo frontend
+### 🎨 Desarrollo frontend
 
 <img src="https://skillicons.dev/icons?i=html,css,react,vue&theme=dark" />
 
-### Desarrollo backend
+### ⚙️ Desarrollo backend
 
 <img src="https://skillicons.dev/icons?i=spring,nodejs&theme=dark" />
 
-### Bases de datos
+### 🗄️ Bases de datos
 
 <img src="https://skillicons.dev/icons?i=mysql,postgres&theme=dark" />
 
-### Herramientas y tecnologías
+### 🔧 Herramientas y tecnologías
 
 <img src="https://skillicons.dev/icons?i=git,github,maven,docker,pnpm,figma,vscode&theme=dark" />
 
-### Administración de bases de datos
+### 🗃️ Administración de bases de datos
 
 <img src="https://img.shields.io/badge/phpMyAdmin-6C3BCE?style=for-the-badge&logo=phpmyadmin&logoColor=white"/>
 
@@ -78,16 +82,6 @@ Me interesa aprender constantemente y fortalecer mis habilidades para desarrolla
 
 ---
 
-## 📚 Actualmente aprendiendo
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=A970FF&center=true&vCenter=true&width=500&lines=Java+y+Spring+Boot;Desarrollo+de+Aplicaciones+Web;Arquitectura+de+Software;Fundamentos+de+Ciberseguridad" />
-
-</div>
-
----
-
 ## 📂 Proyectos
 
 Me interesa desarrollar soluciones tecnológicas enfocadas en:
@@ -108,7 +102,7 @@ Me interesa desarrollar soluciones tecnológicas enfocadas en:
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dannajmg13-ops&layout=compact&theme=midnight-purple&hide_border=true&title_color=B78AFF&text_color=E6D5FF&bg_color=0D0B14"/>
 
-<br/>
+<br/><br/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=dannajmg13-ops&theme=midnight-purple&hide_border=true&background=0D0B14&ring=A970FF&fire=B78AFF&currStreakLabel=D8B4FE"/>
 
@@ -116,7 +110,17 @@ Me interesa desarrollar soluciones tecnológicas enfocadas en:
 
 ---
 
-## 🐍 Actividad en GitHub
+## 🐙 Mi actividad en GitHub
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dannajmg13-ops&bg_color=0D0B14&color=A970FF&line=8B5CF6&point=D8B4FE&area=true&hide_border=true&custom_title=Mi%20actividad%20en%20GitHub"/>
+
+</div>
+
+---
+
+## 🐍 Mis contribuciones
 
 <div align="center">
 
@@ -142,9 +146,10 @@ Me interesa desarrollar soluciones tecnológicas enfocadas en:
 
 ---
 
+<!-- FOOTER -->
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1500&color=A970FF&center=true&vCenter=true&width=500&lines=%C2%A1Gracias+por+visitar+mi+perfil!;Aprender.+Crear.+Innovar.+%F0%9F%92%9C"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1500&color=A970FF&center=true&vCenter=true&width=500&lines=%C2%A1Gracias+por+visitar+mi+perfil!" />
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:120B20,50:54258C,100:A970FF&height=100&section=footer"/>
 
