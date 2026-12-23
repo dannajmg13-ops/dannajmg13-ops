@@ -114,9 +114,10 @@ Me interesa desarrollar soluciones tecnológicas enfocadas en:
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dannajmg13-ops&bg_color=0D0B14&color=A970FF&line=8B5CF6&point=D8B4FE&area=true&hide_border=true&custom_title=Mi%20actividad%20en%20GitHub"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dannajmg13-ops&bg_color=0D0B14&color=D8B4FE&line=A970FF&point=FFFFFF&area=true&area_color=54258C&hide_border=true&radius=12&custom_title=Mi%20historial%20de%20contribuciones" width="100%"/>
 
 </div>
+
 
 ---
 
